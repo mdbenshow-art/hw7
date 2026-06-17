@@ -38,7 +38,7 @@ We trained and compared four model configurations using 5-Fold Cross-Validation 
 ---
 
 ## 3. Advanced Feature Selection Comparison
-We implemented and plotted **all 9 top feature selection algorithms** in a unified comparison visual ([feature_selection_performance_allinone.png](file:///d:/Huan/Chen/L6/feature_selection_performance_allinone.png)):
+We implemented and plotted **all 9 top feature selection algorithms** in a unified comparison visual ([feature_selection_performance_allinone.png](./feature_selection_performance_allinone.png)):
 
 | Rank | Pearson | Spearman | F-test | Mutual Info | RFE | SFS (Fwd) | SBS (Bwd) | Lasso (L1) | Random Forest |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

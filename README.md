@@ -1,16 +1,18 @@
 # L7-Multiple Linear Regression Workflow
 
-This repository implements a modular Scikit-learn regression solution to predict Boston neighborhood housing values based on ecological, structural, and demographic indicators, adhering strictly to the **CRISP-DM (Cross-Industry Standard Process for Data Mining)** methodology.
+![Feature Selection Performance Poster](./feature_selection_performance_allinone.png)
+
+This repository implements a modular Scikit-learn regression solution to predict housing values, adhering strictly to the **CRISP-DM (Cross-Industry Standard Process for Data Mining)** methodology.
 
 ---
 
 ## 📂 Project Structure & Deliverables
 
-- **[solve_boston_housing_crispdm.py](file:///d:/Huan%20Chen/L6%2050%20Startup/solve_boston_housing_crispdm.py)**: The main CRISP-DM pipeline script containing modular functions representing Business Understanding, Data Understanding (EDA), Data Preparation (Pipeline with `ColumnTransformer` + `StandardScaler`), Modeling, Evaluation (5-Fold Cross Validation), and Deployment.
-- **[boston_housing.csv](file:///d:/Huan%20Chen/L6%2050%20Startup/boston_housing.csv)**: The primary Boston Housing dataset containing 506 rows and 14 columns.
-- **[boston_housing_model.pkl](file:///d:/Huan%20Chen/L6%2050%20Startup/boston_housing_model.pkl)**: Serialized final pipeline model (refitted on all 506 samples using the optimal features).
-- **[feature_selection_performance_allinone.png](file:///d:/Huan%20Chen/L6%2050%20Startup/feature_selection_performance_allinone.png)**: Comparative visual comparing 9 top feature selection algorithms (Pearson, Spearman, F-test, Mutual Info, RFE, SFS, SBS, Lasso, and Random Forest).
-- **[hw7.md](file:///d:/Huan%20Chen/L6%2050%20Startup/hw7.md)**: A concise homework summary report of today's work and results.
+- **[solve_linear_regression_crispdm.py](./solve_linear_regression_crispdm.py)**: The main CRISP-DM pipeline script containing modular functions representing Business Understanding, Data Understanding (EDA), Data Preparation (Pipeline with `ColumnTransformer` + `StandardScaler`), Modeling, Evaluation (5-Fold Cross Validation), and Deployment.
+- **[boston_housing.csv](./boston_housing.csv)** / **[data2.csv](./data2.csv)**: Datasets containing housing features and target values.
+- **[linear_regression_model.pkl](./linear_regression_model.pkl)**: Serialized final pipeline model.
+- **[feature_selection_performance_allinone.png](./feature_selection_performance_allinone.png)**: Comparative visual comparing 9 top feature selection algorithms (Pearson, Spearman, F-test, Mutual Info, RFE, SFS, SBS, Lasso, and Random Forest).
+- **[hw7.md](./hw7.md)**: A concise homework summary report of today's work and results.
 
 ---
 
@@ -28,21 +30,21 @@ python solve_boston_housing_crispdm.py
 ```
 
 ### 2. Run the Feature Selection Comparison script
-To calculate the top feature selections for each of the 10 methods at a target subset size:
+To calculate the top feature selections for each of the methods at a target subset size:
 ```bash
-python solve_boston_housing_feature_selection.py
+python solve_linear_regression_feature_selection.py
 ```
 
 ### 3. Generate the Stepwise Feature Selection Comparison Plot
-To fit and compare the feature selection paths for all 9 algorithms as subset size $k$ goes from 1 to 5:
+To fit and compare the feature selection paths for all 9 algorithms as subset size $k$ goes from 1 to 12:
 ```bash
-python plot_boston_housing_allinone.py
+python plot_linear_regression_allinone_data2.py
 ```
 
 ### 4. Run the Interactive Web Dashboard
 To launch the interactive Streamlit web dashboard (which executes all feature selection methods, shows consensus charts, and includes a live house price simulator):
 ```bash
-streamlit run solve_boston_housing_dashboard.py
+streamlit run solve_linear_regression_dashboard.py
 ```
 Or simply double-click **`run_dashboard.bat`** in Windows Explorer.
 
